@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Personal Blog</title>
+    <style>
+        body {
+            background-color: #12121f;
+            color: #cba6f7;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 32px;/* ✅ increase this number */
+            margin: 30px 0 8px;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 24px;/* ✅ increase this number */
+            margin: 20px 0 8px;
+        }
+
+        .intro {
+            text-align: center;
+            font-size: 18px; /* ✅ Make this bigger */
+            margin-bottom: 30px;
+        }
+
+        .nav-bar {
+            display: flex;
+            justify-content: space-between;
+            padding: 0 40px;
+        }
+
+        .nav-bar a {
+            color: #cba6f7;
+            text-decoration: underline;
+            font-size: 17px;/* ✅ Link text size */
+        }
+
+        .content {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 0 30px;
+            line-height: 1.6;
+            font-size: 15px;
+            text-align: center;
+        }
+
+        .page {
+            display: none;
+        }
+
+        #home {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ========== HOME PAGE ========== -->
+    <div id="home" class="page">
+        <img src="banner.jpg" alt="Home Banner">
+        <h1>HOMEPAGE</h1>
+        <p class="intro">What would you like to know?</p>
+
+        <div class="nav-bar">
+            <a href="#" onclick="goTo('about'); return false;">About Me</a>
+            <a href="#" onclick="goTo('hobbies'); return false;">Hobbies</a>
+            <a href="#" onclick="goTo('goals'); return false;">Goals</a>
+        </div>
+    </div>
+
+    <!-- ========== ABOUT ME PAGE ========== -->
+    <div id="about" class="page">
+        <img src="about-banner.jpg" alt="About Me">
+        <h2>Everything you need to know about me</h2>
+
+        <div class="nav-bar">
+            <a href="#" onclick="goTo('home'); return false;">BACK</a>
+            <a href="#" onclick="goTo('hobbies'); return false;">HOBBIES</a>
+            <a href="#" onclick="goTo('goals'); return false;">GOALS</a>
+        </div>
+
+        <div class="content">
+            <p>Hi! I'm Checel Eve Sam. I was born on September 5, 2007. I'm an introverted person, and I'm from Panabo City. I'm a slow learner but I always do my best as a student. I also love listening to music. 💜</p>
+        </div>
+    </div>
+
+    <!-- ========== HOBBIES PAGE ========== -->
+    <div id="hobbies" class="page">
+        <img src="hobbies-banner.jpg" alt="Hobbies">
+        <h2>My Hobbies</h2>
+
+        <div class="nav-bar">
+            <a href="#" onclick="goTo('home'); return false;">BACK</a>
+            <a href="#" onclick="goTo('about'); return false;">ABOUT ME</a>
+            <a href="#" onclick="goTo('goals'); return false;">GOALS</a>
+        </div>
+
+        <div class="content">
+            <p>I like to listen to music, watch movies and Anime, play video games, and I also want to learn how to draw. 🎮🎨</p>
+        </div>
+    </div>
+
+    <!-- ========== GOALS PAGE ========== -->
+    <div id="goals" class="page">
+        <img src="goals-banner.jpg" alt="Goals">
+        <h2>My Goals</h2>
+
+        <div class="nav-bar">
+            <a href="#" onclick="goTo('home'); return false;">BACK</a>
+            <a href="#" onclick="goTo('hobbies'); return false;">HOBBIES</a>
+            <a href="#" onclick="goTo('about'); return false;">ABOUT ME</a>
+        </div>
+
+        <div class="content">
+            <p>My goal is to finish my studies and help my family with what they need. I also want to buy the things I want using my own money, and save some money for emergency purposes. 🌟</p>
+        </div>
+    </div>
+
+    <script>
+        function goTo(pageId) {
+            document.querySelectorAll('.page').forEach(p => p.style.display = 'none');
+            document.getElementById(pageId).style.display = 'block';
+            window.scrollTo(0, 0);
+        }
+    </script>
+
+</body>
+</html>
